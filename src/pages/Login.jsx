@@ -1,5 +1,6 @@
 import "../styles/Login.css";
 import { Link } from "react-router-dom";
+import Button from "../components/IU/Button";
 const Login = () => {
     return (
 
@@ -9,11 +10,10 @@ const Login = () => {
                 <form>
                       <input type="email" placeholder="Correo electronico" />
                       <input type="password" placeholder="Contraseña" />
-                      <button type="submit">Ingresar</button>
+                      <Button texto = "ingresar" ruta='/inicio'></Button>
                 </form> 
-                <Link to="/registro" className="registro">
-                    Registrarse
-                </Link>
+                
+                <Link to = "/registro" className="registro">Registar</Link>
             </div>
         </div>
     );
